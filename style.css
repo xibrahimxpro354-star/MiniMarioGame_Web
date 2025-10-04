@@ -1,0 +1,22 @@
+body {
+  margin: 0;
+  padding: 0;
+  background: #5c94fc;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+#info {
+  display: flex;
+  justify-content: space-between;
+  width: 800px;
+  color: white;
+  font-size: 20px;
+  margin-bottom: 5px;
+}
+canvas {
+  border: 2px solid #000;
+  background: #5c94fc;
+}
